@@ -1,7 +1,8 @@
 # Barangay-waste-reporting-system-UI
 HTML based UI for reporting waste in the barangay used with smart gadget and internet access
 
-#Source Code
+## Source Code
+
 [Brngy_SanIsidro_Waste_Report_System UI.html](https://github.com/user-attachments/files/36503482/Brngy_SanIsidro_Waste_Report_System.UI.html)
 <!DOCTYPE html>
 <html lang="en">
